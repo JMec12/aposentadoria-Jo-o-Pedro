@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:padding="45dp"
+    android:layout_margin="10dp"
+    >
+
+    <Spinner
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="8dp"
+        android:id="@+id/spinner_sexo"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="8dp"
+        android:hint="Digite sua Idade"
+        android:id="@+id/edit_text_idade"
+        android:inputType="number"
+        />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_calcular"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:backgroundTint="#18661C"
+        android:text="Calcular"
+        android:visibility="visible"
+        app:icon="@drawable/velho"
+        app:iconGravity="textStart"
+        tools:layout_editor_absoluteX="162dp"
+        tools:layout_editor_absoluteY="342dp"
+
+        tools:visibility="visible" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:id="@+id/text_view_resultado"
+        tools:text="teste"
+        android:gravity="center_horizontal"
+        android:textSize="16dp"
+        android:layout_marginTop="15dp"
+        />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="João Pedro Figueiredo Terra" />
+
+</LinearLayout>
